@@ -6,6 +6,11 @@ It gathers and displays key statistics about **CPU, memory, disk usage, top proc
 
 ---
 
+## 🔗 Project Link
+This project is part of the [Server Performance Stats Project on Roadmap.sh](https://roadmap.sh/projects/server-stats)
+
+---
+
 ## ✨ Features
 - **Total CPU Usage**: Calculates overall CPU usage percentage.  
 - **Memory Usage**: Shows total, used, and free memory in a human-readable format.  
@@ -31,6 +36,13 @@ The script uses standard Linux utilities, usually pre-installed:
 ---
 
 ## 🚀 Usage
+1. **Save the file**: Make sure the script is saved as `server-stats.sh`.  
+2. **Make it executable**:
+   ```bash
+   chmod +x server-stats.sh
+
+
+
 
 Run the script:
 
@@ -49,5 +61,19 @@ ps aux: Lists all running processes.
 ps aux --sort=-%cpu | head -n 6: Displays top 5 CPU-consuming processes.
 
 journalctl: Queries logs (used here to check failed SSH login attempts).
+
+📄 License
+
+This project is licensed under the MIT License.
+
+
+👉 Add that `Project Link` section at the top (with the Roadmap.sh URL).  
+Then commit and push again:  
+
+```bash
+git add README.md
+git commit -m "Added project URL to README"
+git push
+
 
 
